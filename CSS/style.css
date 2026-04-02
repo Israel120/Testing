@@ -1,0 +1,157 @@
+/* Typograph */
+
+:root{
+    --hover-color:#ffff;
+}
+a{
+    text-decoration: none;
+}
+*, *::before,
+*::after{
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+/* Navigation */
+.navigation{
+    background: #ccc;
+    
+
+}
+.nav__item{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    padding: 2rem 0;
+    
+    
+    
+}
+ul li{
+    
+    list-style-type: none;
+    padding: 1rem 0;
+    color:#393939;
+    font-size: 2rem;
+    transform: all 2s;
+   
+}
+ .nav__item li:hover{
+    cursor: pointer;
+    font-size: 2rem;
+     color: #f3f;
+}
+.logo{
+    font-size: 2rem;
+    display: flex;
+    margin-left: 3rem;
+}
+
+
+@media screen and (min-width:768px) {
+    .logo{
+        margin-left: 3rem;
+    }
+
+    .nav__item{
+        font-size: 2rem;
+        flex-direction: row;
+        justify-content: space-between;
+        padding:0.30rem 0;
+        
+    }
+     ul li{
+        display: inline-flex;
+        padding: 2rem;
+        
+    }
+   
+    
+}
+
+/* Content  */
+
+.card{
+    display: block;
+    background: #232323;
+
+}
+.brand__image{
+    width: 100px;
+    background: rgb(241, 238, 231)
+}
+.card__body{
+    color: #ffff;
+    font-size: 2rem;
+    padding: 2rem;
+   
+}
+
+
+
+
+@media screen and (min-width:768px) {
+
+.card{
+    display: flex;
+    justify-content: flex-start;
+   
+
+    
+    
+    
+}
+    
+    .card__price{
+        display: flex;
+        justify-content: space-around;
+        align-self: self-end;
+         gap: 50rem;
+    
+       
+        
+    }
+
+    .card__price p{
+        display: inline;
+        align-self: center;
+        
+
+    }
+}
+.table__container{
+    background: palevioletred;
+    width: 200px;
+    color: #fff;
+    font-size: 2rem;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin: 2rem auto;
+   
+   
+}
+table td{
+   padding-left: 2rem;
+   gap: 2rem;
+  
+    
+}
+
+.btn{
+    border: 2px solid green;
+    background: green;
+    color: #ffff;
+    border-radius: 10px;
+
+}
